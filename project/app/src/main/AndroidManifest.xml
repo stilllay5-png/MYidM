@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.zhost.myid">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/zaw"
+        android:roundIcon="@drawable/zaw"
+        android:label="Zhost MyID"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App"
+        android:usesCleartextTraffic="true">
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.zhost.myid.androidx-startup"
+            android:exported="false"
+            tools:node="remove" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".OtpActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KittyFallActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KittyFallHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KongIslandActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KongIslandShopActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KongIslandExchangeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SpinWheelActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MyIDGoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GameStoreActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GameHistoryActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".KittyFallService"
+            android:exported="false" />
+
+        <service
+            android:name=".KongIslandService"
+            android:exported="false" />
+
+    </application>
+</manifest>

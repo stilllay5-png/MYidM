@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "kind": "project",
+  "name": "Myid",
+  "description": "",
+  "author": "",
+  "createdBy": "CodeAssist",
+  "exportedAt": 1797081856019,
+  "isAndroid": true,
+  "packageName": "com.zhost.myid",
+  "moduleCount": 1,
+  "modules": [
+    "app"
+  ],
+  "moduleInfos": [
+    {
+      "name": "app",
+      "path": "app",
+      "type": "android-app",
+      "files": 62,
+      "size": 2178573
+    }
+  ],
+  "fileCount": 65,
+  "uncompressedSize": 2186421,
+  "hasBundledDeps": false,
+  "iconEntry": "icon.png",
+  "store": null
+}
