@@ -3,149 +3,234 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0F172A"
+    android:background="#090D16"
     android:fillViewport="true">
 
-    <LinearLayout
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:orientation="vertical"
-        android:paddingStart="24dp"
-        android:paddingTop="48dp"
-        android:paddingEnd="24dp"
-        android:paddingBottom="32dp">
+        android:layout_height="match_parent">
 
-        <!-- App Brand Badge -->
+        <!-- Ambient Glow Orb (Top-Right Orange) -->
         <com.google.android.material.card.MaterialCardView
-            android:layout_width="76dp"
-            android:layout_height="76dp"
-            android:layout_marginBottom="20dp"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="-70dp"
+            android:layout_marginEnd="-70dp"
+            android:alpha="0.22"
             app:cardBackgroundColor="#FF6B00"
-            app:cardCornerRadius="24dp"
-            app:cardElevation="10dp"
-            app:strokeWidth="0dp">
+            app:cardCornerRadius="120dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp" />
 
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:gravity="center"
-                android:text="M"
-                android:textColor="#FFFFFF"
-                android:textSize="36sp"
-                android:textStyle="bold" />
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Main Title -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:gravity="center"
-            android:text="Zhost MyID"
-            android:textColor="#FFFFFF"
-            android:textSize="28sp"
-            android:textStyle="bold" />
-
-        <!-- Subtitle -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:layout_marginBottom="32dp"
-            android:gravity="center"
-            android:text="Mytel ဖုန်းနံပါတ်ဖြင့် အကောင့်ဝင်ရောက်ပါ"
-            android:textColor="#94A3B8"
-            android:textSize="14sp" />
-
-        <!-- Main White Card -->
+        <!-- Ambient Glow Orb (Bottom-Left Electric Blue) -->
         <com.google.android.material.card.MaterialCardView
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="bottom|start"
+            android:layout_marginStart="-80dp"
+            android:layout_marginBottom="-60dp"
+            android:alpha="0.16"
+            app:cardBackgroundColor="#38BDF8"
+            app:cardCornerRadius="110dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp" />
+
+        <!-- Main Content -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="20dp"
-            app:cardElevation="10dp"
-            app:strokeWidth="0dp">
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="48dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="32dp">
 
-            <LinearLayout
+            <!-- Brand Badge (Glassy Double Ring) -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="86dp"
+                android:layout_height="86dp"
+                android:layout_marginBottom="20dp"
+                app:cardBackgroundColor="#1AFFFFFF"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#33FFFFFF"
+                app:strokeWidth="1dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="68dp"
+                    android:layout_height="68dp"
+                    android:layout_gravity="center"
+                    app:cardBackgroundColor="#FF6B00"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="8dp"
+                    app:strokeWidth="0dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="M"
+                        android:textColor="#FFFFFF"
+                        android:textSize="34sp"
+                        android:textStyle="bold" />
+                </com.google.android.material.card.MaterialCardView>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Main Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:letterSpacing="0.02"
+                android:text="Zhost MyID"
+                android:textColor="#F8FAFC"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <!-- Subtitle Pill -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:gravity="center"
+                android:text="Mytel ဖုန်းနံပါတ်ဖြင့် အကောင့်ဝင်ရောက်ပါ"
+                android:textColor="#94A3B8"
+                android:textSize="14sp" />
+
+            <!-- Glassy Login Card -->
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:paddingStart="24dp"
-                android:paddingTop="28dp"
-                android:paddingEnd="24dp"
-                android:paddingBottom="28dp">
+                app:cardBackgroundColor="#14FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#2EFFFFFF"
+                app:strokeWidth="1dp">
 
-                <!-- Field Label -->
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    android:text="ဖုန်းနံပါတ်"
-                    android:textColor="#1E293B"
-                    android:textSize="14sp"
-                    android:textStyle="bold" />
-
-                <!-- Phone Input Field (Original ID: etPhone) -->
-                <com.google.android.material.textfield.TextInputLayout
-                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    app:boxCornerRadiusBottomEnd="14dp"
-                    app:boxCornerRadiusBottomStart="14dp"
-                    app:boxCornerRadiusTopEnd="14dp"
-                    app:boxCornerRadiusTopStart="14dp"
-                    app:boxStrokeColor="#FF6B00"
-                    app:hintEnabled="false">
+                    android:orientation="vertical"
+                    android:paddingStart="22dp"
+                    android:paddingTop="28dp"
+                    android:paddingEnd="22dp"
+                    android:paddingBottom="26dp">
 
-                    <com.google.android.material.textfield.TextInputEditText
-                        android:id="@+id/etPhone"
+                    <!-- Section Title -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="ကြိုဆိုပါတယ်"
+                        android:textColor="#FFFFFF"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="22dp"
+                        android:text="ဆက်လက်အသုံးပြုရန် သင့်ဖုန်းနံပါတ်ကို ထည့်ပါ"
+                        android:textColor="#94A3B8"
+                        android:textSize="13sp" />
+
+                    <!-- Field Label -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="ဖုန်းနံပါတ်"
+                        android:textColor="#E2E8F0"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <!-- Glassy Phone Input Field (Original ID: etPhone) -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:hint="09xxxxxxxxx"
-                        android:imeOptions="actionDone"
-                        android:inputType="phone"
-                        android:maxLength="11"
-                        android:padding="16dp"
-                        android:textColor="#0F172A"
-                        android:textColorHint="#94A3B8"
-                        android:textSize="16sp" />
-                </com.google.android.material.textfield.TextInputLayout>
+                        app:boxBackgroundColor="#1F000000"
+                        app:boxCornerRadiusBottomEnd="16dp"
+                        app:boxCornerRadiusBottomStart="16dp"
+                        app:boxCornerRadiusTopEnd="16dp"
+                        app:boxCornerRadiusTopStart="16dp"
+                        app:boxStrokeColor="#FF6B00"
+                        app:boxStrokeWidth="1dp"
+                        app:boxStrokeWidthFocused="2dp"
+                        app:hintEnabled="false">
 
-                <!-- Helper Text -->
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etPhone"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="09xxxxxxxxx"
+                            android:imeOptions="actionDone"
+                            android:inputType="phone"
+                            android:maxLength="11"
+                            android:padding="16dp"
+                            android:textColor="#FFFFFF"
+                            android:textColorHint="#64748B"
+                            android:textSize="16sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Helper Text -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="24dp"
+                        android:text="OTP ကုဒ်ကို SMS မှတစ်ဆင့် ပေးပို့ပါမည်"
+                        android:textColor="#94A3B8"
+                        android:textSize="12sp" />
+
+                    <!-- Send OTP Button (Original ID: btnSendOtp) -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSendOtp"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:letterSpacing="0.02"
+                        android:text="OTP ကုဒ်ပို့မည်"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="#FF6B00"
+                        app:cornerRadius="16dp"
+                        app:elevation="6dp"
+                        app:rippleColor="#40FFFFFF" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Security Footer Badge -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                app:cardBackgroundColor="#0DFFFFFF"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#1FFFFFFF"
+                app:strokeWidth="1dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:layout_marginBottom="24dp"
-                    android:text="OTP ကုဒ်ကို SMS မှတစ်ဆင့် ပေးပို့ပါမည်"
-                    android:textColor="#64748B"
+                    android:paddingStart="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="8dp"
+                    android:text="🔒  Secure OTP Authentication"
+                    android:textColor="#94A3B8"
                     android:textSize="12sp" />
+            </com.google.android.material.card.MaterialCardView>
 
-                <!-- Send OTP Button (Original ID: btnSendOtp) -->
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnSendOtp"
-                    android:layout_width="match_parent"
-                    android:layout_height="54dp"
-                    android:text="OTP ကုဒ်ပို့မည်"
-                    android:textAllCaps="false"
-                    android:textColor="#FFFFFF"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    app:backgroundTint="#FF6B00"
-                    app:cornerRadius="14dp" />
-
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Footer Text -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:gravity="center"
-            android:text="Secure OTP Authentication"
-            android:textColor="#64748B"
-            android:textSize="12sp" />
-
-    </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
 </ScrollView>
