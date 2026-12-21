@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F7FB"
+    android:background="#0F172A"
     android:clipChildren="false"
     android:clipToPadding="false"
     android:orientation="vertical">
@@ -29,14 +29,14 @@
                 android:clipToPadding="false"
                 android:orientation="vertical">
 
-                <!-- Top Blue Gradient Header -->
+                <!-- Top Glass Header -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="185dp"
-                    android:background="@drawable/bg_header_gradient"
+                    android:background="#1E293B"
                     android:orientation="vertical"
                     android:paddingLeft="20dp"
-                    android:paddingTop="22dp"
+                    android:paddingTop="24dp"
                     android:paddingRight="20dp">
 
                     <LinearLayout
@@ -54,7 +54,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Zhost MyID"
+                                android:text="MG Khant Bot"
                                 android:textColor="#FFFFFF"
                                 android:textSize="24sp"
                                 android:textStyle="bold" />
@@ -63,8 +63,8 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
-                                android:text="Account &amp; Mini-Games Hub"
-                                android:textColor="#DBEAFE"
+                                android:text="Glasshouse Account &amp; Mini-Games Hub"
+                                android:textColor="#94A3B8"
                                 android:textSize="12sp" />
                         </LinearLayout>
 
@@ -84,17 +84,17 @@
                     </LinearLayout>
                 </LinearLayout>
 
-                <!-- Floating Profile & Balances Card -->
+                <!-- Floating Glasshouse Profile & Balances Card -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginLeft="16dp"
                     android:layout_marginTop="-88dp"
                     android:layout_marginRight="16dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:cardCornerRadius="22dp"
-                    app:cardElevation="6dp"
-                    app:strokeColor="#CBD5E1"
+                    app:cardBackgroundColor="#26FFFFFF"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#4DFFFFFF"
                     app:strokeWidth="1dp">
 
                     <LinearLayout
@@ -111,13 +111,13 @@
                             android:orientation="horizontal">
 
                             <com.google.android.material.card.MaterialCardView
-                                android:layout_width="50dp"
-                                android:layout_height="50dp"
+                                android:layout_width="52dp"
+                                android:layout_height="52dp"
                                 android:layout_marginEnd="12dp"
-                                app:cardBackgroundColor="#EFF6FF"
-                                app:cardCornerRadius="25dp"
+                                app:cardBackgroundColor="#33FFFFFF"
+                                app:cardCornerRadius="26dp"
                                 app:cardElevation="0dp"
-                                app:strokeColor="#BFDBFE"
+                                app:strokeColor="#80FFFFFF"
                                 app:strokeWidth="1.5dp">
 
                                 <ImageView
@@ -147,7 +147,7 @@
                                         android:ellipsize="end"
                                         android:maxLines="1"
                                         android:text="Mytel User"
-                                        android:textColor="#0F172A"
+                                        android:textColor="#FFFFFF"
                                         android:textSize="17sp"
                                         android:textStyle="bold" />
 
@@ -156,13 +156,13 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:layout_marginStart="6dp"
-                                        android:background="@drawable/bg_pill_blue_light"
+                                        android:background="@drawable/bg_pill_translucent"
                                         android:paddingLeft="8dp"
                                         android:paddingTop="2dp"
                                         android:paddingRight="8dp"
                                         android:paddingBottom="2dp"
                                         android:text="--"
-                                        android:textColor="#0369A1"
+                                        android:textColor="#FFFFFF"
                                         android:textSize="10sp"
                                         android:textStyle="bold" />
                                 </LinearLayout>
@@ -173,7 +173,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:text="09xxxxxxxxx"
-                                    android:textColor="#64748B"
+                                    android:textColor="#CBD5E1"
                                     android:textSize="13sp" />
                             </LinearLayout>
 
@@ -188,11 +188,11 @@
                                 android:paddingRight="12dp"
                                 android:text="Logout"
                                 android:textAllCaps="false"
-                                android:textColor="#DC2626"
+                                android:textColor="#FCA5A5"
                                 android:textSize="11sp"
                                 android:textStyle="bold"
                                 app:cornerRadius="10dp"
-                                app:strokeColor="#FECACA" />
+                                app:strokeColor="#66F87171" />
                         </LinearLayout>
 
                         <!-- Row 1: Main Balance & Data -->
@@ -202,65 +202,83 @@
                             android:layout_marginTop="16dp"
                             android:orientation="horizontal">
 
-                            <LinearLayout
+                            <com.google.android.material.card.MaterialCardView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:background="@drawable/bg_stat_box_blue"
-                                android:gravity="center"
-                                android:orientation="vertical"
-                                android:padding="12dp">
+                                app:cardBackgroundColor="#1AFFFFFF"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:strokeColor="#33FFFFFF"
+                                app:strokeWidth="1dp">
 
-                                <TextView
-                                    android:layout_width="wrap_content"
+                                <LinearLayout
+                                    android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
-                                    android:text="MAIN BALANCE"
-                                    android:textColor="#1D4ED8"
-                                    android:textSize="10sp"
-                                    android:textStyle="bold" />
+                                    android:gravity="center"
+                                    android:orientation="vertical"
+                                    android:padding="12dp">
 
-                                <TextView
-                                    android:id="@+id/tvMainBalance"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="4dp"
-                                    android:text="0 Ks"
-                                    android:textColor="#1E3A8A"
-                                    android:textSize="18sp"
-                                    android:textStyle="bold" />
-                            </LinearLayout>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="MAIN BALANCE"
+                                        android:textColor="#93C5FD"
+                                        android:textSize="10sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvMainBalance"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="4dp"
+                                        android:text="0 Ks"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+                            </com.google.android.material.card.MaterialCardView>
 
                             <View
                                 android:layout_width="10dp"
                                 android:layout_height="1dp" />
 
-                            <LinearLayout
+                            <com.google.android.material.card.MaterialCardView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:background="@drawable/bg_stat_box_green"
-                                android:gravity="center"
-                                android:orientation="vertical"
-                                android:padding="12dp">
+                                app:cardBackgroundColor="#1AFFFFFF"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:strokeColor="#33FFFFFF"
+                                app:strokeWidth="1dp">
 
-                                <TextView
-                                    android:layout_width="wrap_content"
+                                <LinearLayout
+                                    android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
-                                    android:text="MOBILE DATA"
-                                    android:textColor="#047857"
-                                    android:textSize="10sp"
-                                    android:textStyle="bold" />
+                                    android:gravity="center"
+                                    android:orientation="vertical"
+                                    android:padding="12dp">
 
-                                <TextView
-                                    android:id="@+id/tvData"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="4dp"
-                                    android:text="0 MB"
-                                    android:textColor="#065F46"
-                                    android:textSize="18sp"
-                                    android:textStyle="bold" />
-                            </LinearLayout>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="MOBILE DATA"
+                                        android:textColor="#6EE7B7"
+                                        android:textSize="10sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvData"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="4dp"
+                                        android:text="0 MB"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+                            </com.google.android.material.card.MaterialCardView>
                         </LinearLayout>
 
                         <!-- Row 2: Voice & Loyalty Points -->
@@ -270,111 +288,139 @@
                             android:layout_marginTop="10dp"
                             android:orientation="horizontal">
 
-                            <LinearLayout
+                            <com.google.android.material.card.MaterialCardView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:background="@drawable/bg_console_box"
-                                android:gravity="center"
-                                android:orientation="vertical"
-                                android:padding="12dp">
+                                app:cardBackgroundColor="#1AFFFFFF"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:strokeColor="#33FFFFFF"
+                                app:strokeWidth="1dp">
 
-                                <TextView
-                                    android:layout_width="wrap_content"
+                                <LinearLayout
+                                    android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
-                                    android:text="VOICE"
-                                    android:textColor="#475569"
-                                    android:textSize="10sp"
-                                    android:textStyle="bold" />
+                                    android:gravity="center"
+                                    android:orientation="vertical"
+                                    android:padding="12dp">
 
-                                <TextView
-                                    android:id="@+id/tvVoice"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="4dp"
-                                    android:text="0 Min"
-                                    android:textColor="#0F172A"
-                                    android:textSize="18sp"
-                                    android:textStyle="bold" />
-                            </LinearLayout>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="VOICE"
+                                        android:textColor="#CBD5E1"
+                                        android:textSize="10sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvVoice"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="4dp"
+                                        android:text="0 Min"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+                            </com.google.android.material.card.MaterialCardView>
 
                             <View
                                 android:layout_width="10dp"
                                 android:layout_height="1dp" />
 
-                            <LinearLayout
+                            <com.google.android.material.card.MaterialCardView
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:background="@drawable/bg_stat_box_blue"
-                                android:gravity="center"
-                                android:orientation="vertical"
-                                android:padding="12dp">
+                                app:cardBackgroundColor="#1AFFFFFF"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:strokeColor="#33FFFFFF"
+                                app:strokeWidth="1dp">
 
-                                <TextView
-                                    android:layout_width="wrap_content"
+                                <LinearLayout
+                                    android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
-                                    android:text="LOYALTY POINTS"
-                                    android:textColor="#1D4ED8"
-                                    android:textSize="10sp"
-                                    android:textStyle="bold" />
+                                    android:gravity="center"
+                                    android:orientation="vertical"
+                                    android:padding="12dp">
 
-                                <TextView
-                                    android:id="@+id/tvPoints"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:layout_marginTop="4dp"
-                                    android:text="0"
-                                    android:textColor="#1E3A8A"
-                                    android:textSize="18sp"
-                                    android:textStyle="bold" />
-                            </LinearLayout>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="LOYALTY POINTS"
+                                        android:textColor="#FDBA74"
+                                        android:textSize="10sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvPoints"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="4dp"
+                                        android:text="0"
+                                        android:textColor="#FFFFFF"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+                            </com.google.android.material.card.MaterialCardView>
                         </LinearLayout>
 
                         <!-- Monthly Point Exchange Progress -->
-                        <LinearLayout
+                        <com.google.android.material.card.MaterialCardView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="14dp"
-                            android:background="@drawable/bg_console_box"
-                            android:orientation="vertical"
-                            android:padding="12dp">
+                            app:cardBackgroundColor="#1AFFFFFF"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#33FFFFFF"
+                            app:strokeWidth="1dp">
 
                             <LinearLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:orientation="horizontal">
+                                android:orientation="vertical"
+                                android:padding="12dp">
 
-                                <TextView
-                                    android:id="@+id/tvPointUsage"
-                                    android:layout_width="0dp"
+                                <LinearLayout
+                                    android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
-                                    android:layout_weight="1"
-                                    android:text="0 used"
-                                    android:textColor="#475569"
-                                    android:textSize="12sp"
-                                    android:textStyle="bold" />
+                                    android:orientation="horizontal">
 
-                                <TextView
-                                    android:id="@+id/tvMonthlyTotal"
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="0/10,000 Total"
-                                    android:textColor="#1976D2"
-                                    android:textSize="12sp"
-                                    android:textStyle="bold" />
+                                    <TextView
+                                        android:id="@+id/tvPointUsage"
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:text="0 used"
+                                        android:textColor="#CBD5E1"
+                                        android:textSize="12sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/tvMonthlyTotal"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="0/10,000 Total"
+                                        android:textColor="#93C5FD"
+                                        android:textSize="12sp"
+                                        android:textStyle="bold" />
+                                </LinearLayout>
+
+                                <ProgressBar
+                                    android:id="@+id/progressPoints"
+                                    style="?android:attr/progressBarStyleHorizontal"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="8dp"
+                                    android:layout_marginTop="8dp"
+                                    android:max="10000"
+                                    android:progress="0"
+                                    android:progressBackgroundTint="#33FFFFFF"
+                                    android:progressTint="#FF6B00" />
                             </LinearLayout>
-
-                            <ProgressBar
-                                android:id="@+id/progressPoints"
-                                style="?android:attr/progressBarStyleHorizontal"
-                                android:layout_width="match_parent"
-                                android:layout_height="8dp"
-                                android:layout_marginTop="8dp"
-                                android:max="10000"
-                                android:progress="0"
-                                android:progressTint="#1976D2" />
-                        </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
 
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
@@ -386,11 +432,11 @@
                     android:layout_marginLeft="20dp"
                     android:layout_marginTop="20dp"
                     android:text="Mini-Games Automation"
-                    android:textColor="#0F172A"
+                    android:textColor="#F8FAFC"
                     android:textSize="16sp"
                     android:textStyle="bold" />
 
-                <!-- Kitty Fall Game Card -->
+                <!-- Kitty Fall Glass Card -->
                 <com.google.android.material.card.MaterialCardView
                     android:id="@+id/cardKittyFall"
                     android:layout_width="match_parent"
@@ -400,10 +446,10 @@
                     android:layout_marginRight="16dp"
                     android:clickable="true"
                     android:focusable="true"
-                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardBackgroundColor="#26FFFFFF"
                     app:cardCornerRadius="20dp"
-                    app:cardElevation="6dp"
-                    app:strokeColor="#CBD5E1"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#4DFFFFFF"
                     app:strokeWidth="1dp">
 
                     <LinearLayout
@@ -413,17 +459,21 @@
                         android:orientation="horizontal"
                         android:padding="16dp">
 
-                        <LinearLayout
+                        <com.google.android.material.card.MaterialCardView
                             android:layout_width="48dp"
                             android:layout_height="48dp"
-                            android:background="@drawable/bg_stat_box_blue"
-                            android:gravity="center">
+                            app:cardBackgroundColor="#333B82F6"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#6660A5FA"
+                            app:strokeWidth="1dp">
 
                             <ImageView
                                 android:layout_width="24dp"
                                 android:layout_height="24dp"
+                                android:layout_gravity="center"
                                 android:src="@drawable/ic_game_trophy" />
-                        </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
 
                         <LinearLayout
                             android:layout_width="0dp"
@@ -437,7 +487,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Kitty Fall"
-                                android:textColor="#0F172A"
+                                android:textColor="#FFFFFF"
                                 android:textSize="16sp"
                                 android:textStyle="bold" />
 
@@ -446,7 +496,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:text="Auto-Play Bot • Data &amp; Points"
-                                android:textColor="#64748B"
+                                android:textColor="#CBD5E1"
                                 android:textSize="12sp" />
                         </LinearLayout>
 
@@ -465,7 +515,7 @@
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- Kong Island Game Card -->
+                <!-- Kong Island Glass Card -->
                 <com.google.android.material.card.MaterialCardView
                     android:id="@+id/cardKongIsland"
                     android:layout_width="match_parent"
@@ -475,10 +525,10 @@
                     android:layout_marginRight="16dp"
                     android:clickable="true"
                     android:focusable="true"
-                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardBackgroundColor="#26FFFFFF"
                     app:cardCornerRadius="20dp"
-                    app:cardElevation="6dp"
-                    app:strokeColor="#CBD5E1"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#4DFFFFFF"
                     app:strokeWidth="1dp">
 
                     <LinearLayout
@@ -488,17 +538,21 @@
                         android:orientation="horizontal"
                         android:padding="16dp">
 
-                        <LinearLayout
+                        <com.google.android.material.card.MaterialCardView
                             android:layout_width="48dp"
                             android:layout_height="48dp"
-                            android:background="@drawable/bg_stat_box_green"
-                            android:gravity="center">
+                            app:cardBackgroundColor="#3310B981"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#6634D399"
+                            app:strokeWidth="1dp">
 
                             <ImageView
                                 android:layout_width="24dp"
                                 android:layout_height="24dp"
+                                android:layout_gravity="center"
                                 android:src="@drawable/ic_game_trophy" />
-                        </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
 
                         <LinearLayout
                             android:layout_width="0dp"
@@ -512,7 +566,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Kong Island"
-                                android:textColor="#0F172A"
+                                android:textColor="#FFFFFF"
                                 android:textSize="16sp"
                                 android:textStyle="bold" />
 
@@ -521,7 +575,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:text="Banana Farm • Spin &amp; Exchange"
-                                android:textColor="#64748B"
+                                android:textColor="#CBD5E1"
                                 android:textSize="12sp" />
                         </LinearLayout>
 
@@ -540,7 +594,7 @@
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- MyID GO Game Card -->
+                <!-- MyID GO Glass Card -->
                 <com.google.android.material.card.MaterialCardView
                     android:id="@+id/cardMyIdGo"
                     android:layout_width="match_parent"
@@ -550,10 +604,10 @@
                     android:layout_marginRight="16dp"
                     android:clickable="true"
                     android:focusable="true"
-                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardBackgroundColor="#26FFFFFF"
                     app:cardCornerRadius="20dp"
-                    app:cardElevation="6dp"
-                    app:strokeColor="#CBD5E1"
+                    app:cardElevation="0dp"
+                    app:strokeColor="#4DFFFFFF"
                     app:strokeWidth="1dp">
 
                     <LinearLayout
@@ -563,17 +617,21 @@
                         android:orientation="horizontal"
                         android:padding="16dp">
 
-                        <LinearLayout
+                        <com.google.android.material.card.MaterialCardView
                             android:layout_width="48dp"
                             android:layout_height="48dp"
-                            android:background="@drawable/bg_stat_box_blue"
-                            android:gravity="center">
+                            app:cardBackgroundColor="#33FF6B00"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#66FB923C"
+                            app:strokeWidth="1dp">
 
                             <ImageView
                                 android:layout_width="24dp"
                                 android:layout_height="24dp"
+                                android:layout_gravity="center"
                                 android:src="@drawable/ic_game_trophy" />
-                        </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
 
                         <LinearLayout
                             android:layout_width="0dp"
@@ -587,7 +645,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="MyID GO"
-                                android:textColor="#0F172A"
+                                android:textColor="#FFFFFF"
                                 android:textSize="16sp"
                                 android:textStyle="bold" />
 
@@ -596,7 +654,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:text="Auto-Play • Store &amp; Jackfruit Rank"
-                                android:textColor="#64748B"
+                                android:textColor="#CBD5E1"
                                 android:textSize="12sp" />
                         </LinearLayout>
 
@@ -622,13 +680,13 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
                     android:layout_marginTop="24dp"
-                    android:background="@drawable/bg_pill_blue_light"
+                    android:background="@drawable/bg_pill_translucent"
                     android:paddingLeft="18dp"
                     android:paddingTop="7dp"
                     android:paddingRight="18dp"
                     android:paddingBottom="7dp"
-                    android:text="Zhost Tech Community • @ZhostTech"
-                    android:textColor="#0369A1"
+                    android:text="MG Khant Bot • @ZhostTech"
+                    android:textColor="#E2E8F0"
                     android:textSize="12sp"
                     android:textStyle="bold" />
 
